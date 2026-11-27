@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q8 - Dynamic Blog Posts</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:820px;margin:20px auto;padding:0 12px;line-height:1.5}
+button{padding:6px 12px;margin:4px;cursor:pointer}
+input,select{padding:6px;margin:4px}
+.card{border:1px solid #ccc;border-radius:6px;padding:10px;margin:8px 0}
+ul{list-style:none;padding:0}
+.post{border:1px solid #ccc;padding:10px;margin:8px 0;border-radius:6px}.tag{background:#ddd;border-radius:10px;padding:2px 8px;margin:2px;font-size:.8em;display:inline-block}.kw{background:#fff3b0;border-color:orange}.featured{border-color:gold;border-width:2px}
+</style>
+</head>
+<body>
+<header><h1>Blog Admin</h1></header>
+<main>
+  <section class="card">
+    <button id="addPost">Add New Post</button><button id="prependPost">Prepend Featured Post</button><button id="removeLast">Remove Last Post</button><br>
+    <input type="text" id="tagText" placeholder="Tag text"> (then click a tag button inside a post)<br>
+    <input type="text" id="keyword" placeholder="Keyword"><button id="highlight">Highlight Posts</button>
+  </section>
+  <section id="posts">
+    <article class="post"><h3>Intro to jQuery</h3><p>Getting started with selectors.</p><button class="tb">Tag Before</button><button class="ta">Tag After</button></article>
+    <article class="post"><h3>CSS Grid Tips</h3><p>Layouts made easy.</p><button class="tb">Tag Before</button><button class="ta">Tag After</button></article>
+    <article class="post"><h3>JavaScript Events</h3><p>Click, hover and more.</p><button class="tb">Tag Before</button><button class="ta">Tag After</button></article>
+    <article class="post"><h3>Responsive Design</h3><p>Mobile first approach.</p><button class="tb">Tag Before</button><button class="ta">Tag After</button></article>
+    <article class="post"><h3>Intro to Node</h3><p>Server side JavaScript.</p><button class="tb">Tag Before</button><button class="ta">Tag After</button></article>
+  </section>
+</main>
+<!-- jQuery library (from CDN) then our own script -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="q8.js"></script>
+</body>
+</html>

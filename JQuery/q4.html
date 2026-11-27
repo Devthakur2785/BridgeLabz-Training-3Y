@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q4 - Special Offer Banner</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:820px;margin:20px auto;padding:0 12px;line-height:1.5}
+button{padding:6px 12px;margin:4px;cursor:pointer}
+input,select{padding:6px;margin:4px}
+.card{border:1px solid #ccc;border-radius:6px;padding:10px;margin:8px 0}
+ul{list-style:none;padding:0}
+.banner{padding:16px;color:#fff;border-radius:6px;margin:6px 0}.b1{background:#e74c3c}.b2{background:#3498db}.b3{background:#27ae60}.b4{background:#8e44ad}.b5{background:#e67e22}#rotator{position:relative;height:70px}.slide{position:absolute;inset:0;display:none}
+</style>
+</head>
+<body>
+<header><h1>Special Offers</h1></header>
+<main>
+  <section>
+    <h2>Banner controls</h2>
+    <label>Target: <select id="target"><option value=".banner">All banners</option><option value="#b1">Banner 1</option><option value="#b2">Banner 2</option><option value="#b3">Banner 3</option><option value="#b4">Banner 4</option><option value="#b5">Banner 5</option></select></label><br>
+    <button id="hide">Hide</button><button id="show">Show</button>
+    <button id="slideUp">Slide Up</button><button id="slideDown">Slide Down</button>
+    <button id="fadeOut">Fade Out</button><button id="fadeIn">Fade In</button>
+    <div class="banner b1" id="b1">50% off Electronics</div>
+    <div class="banner b2" id="b2">Free shipping over $50</div>
+    <div class="banner b3" id="b3">Buy 1 Get 1 Free</div>
+    <div class="banner b4" id="b4">New Year Mega Sale</div>
+    <div class="banner b5" id="b5">Flash Sale: 2 hours only</div>
+  </section>
+  <section>
+    <h2>Auto-rotating banner (every 5 seconds)</h2>
+    <div id="rotator">
+      <div class="slide banner b1">Offer 1: 50% off Electronics</div>
+      <div class="slide banner b2">Offer 2: Free shipping</div>
+      <div class="slide banner b3">Offer 3: Buy 1 Get 1</div>
+      <div class="slide banner b4">Offer 4: Mega Sale</div>
+      <div class="slide banner b5">Offer 5: Flash Sale</div>
+    </div>
+  </section>
+</main>
+<!-- jQuery library (from CDN) then our own script -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="q4.js"></script>
+</body>
+</html>

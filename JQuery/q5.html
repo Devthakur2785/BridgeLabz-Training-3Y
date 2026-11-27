@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q5 - Team Members Directory</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:820px;margin:20px auto;padding:0 12px;line-height:1.5}
+button{padding:6px 12px;margin:4px;cursor:pointer}
+input,select{padding:6px;margin:4px}
+.card{border:1px solid #ccc;border-radius:6px;padding:10px;margin:8px 0}
+ul{list-style:none;padding:0}
+.employee{padding:6px;border-bottom:1px solid #eee;cursor:pointer}.manager{font-weight:bold}.contact{display:none;font-size:.85em;color:#555;padding-left:14px}.hl{background:#ffe08a}.sib{background:#c8f7c5}.dept-title{cursor:pointer}
+</style>
+</head>
+<body>
+<header><h1>Team Directory</h1><button id="randomBtn">Select Random Employee</button></header>
+<main>
+  <section class="dept card">
+    <h3 class="dept-title">Engineering (click to colour members)</h3>
+    <button class="toggle">Collapse/Expand</button>
+    <ul class="team">
+      <li class="employee manager" data-id="m1">Asha Rao (Manager)</li><li class="contact">asha@corp.com | 555-0101</li>
+      <li class="employee" data-manager="m1">Ben Lee</li><li class="contact">ben@corp.com | 555-0102</li>
+      <li class="employee" data-manager="m1">Chitra Iyer</li><li class="contact">chitra@corp.com | 555-0103</li>
+      <li class="employee" data-manager="m1">Dev Patel</li><li class="contact">dev@corp.com | 555-0104</li>
+    </ul>
+  </section>
+  <section class="dept card">
+    <h3 class="dept-title">Marketing (click to colour members)</h3>
+    <button class="toggle">Collapse/Expand</button>
+    <ul class="team">
+      <li class="employee manager" data-id="m2">Esha Nair (Manager)</li><li class="contact">esha@corp.com | 555-0201</li>
+      <li class="employee" data-manager="m2">Farhan Ali</li><li class="contact">farhan@corp.com | 555-0202</li>
+      <li class="employee" data-manager="m2">Gita Rao</li><li class="contact">gita@corp.com | 555-0203</li>
+    </ul>
+  </section>
+</main>
+<!-- jQuery library (from CDN) then our own script -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="q5.js"></script>
+</body>
+</html>

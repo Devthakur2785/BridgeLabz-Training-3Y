@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q2 - Product Highlight</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:820px;margin:20px auto;padding:0 12px;line-height:1.5}
+button{padding:6px 12px;margin:4px;cursor:pointer}
+input,select{padding:6px;margin:4px}
+.card{border:1px solid #ccc;border-radius:6px;padding:10px;margin:8px 0}
+ul{list-style:none;padding:0}
+.product{position:relative;cursor:pointer}.product.highlight{background:#fff3b0}.fav{position:absolute;right:10px;top:8px;font-size:22px;color:#999}.fav.selected{color:red}.details{display:none;color:#555;font-size:.9em}.product[data-discount]{border:2px dashed green}.product[data-stock="0"]{opacity:.6}
+</style>
+</head>
+<body>
+<header><h1>Products</h1></header>
+<main id="products">
+  <article class="product card" data-stock="5"  data-discount="10%"><h3>Laptop</h3><p>$900</p><span class="fav">&#9829;</span><p class="details">16GB RAM, 512GB SSD. 10% off!</p></article>
+  <article class="product card" data-stock="0"><h3>Headphones</h3><p>$120</p><span class="fav">&#9829;</span><p class="details">Wireless, noise cancelling.</p></article>
+  <article class="product card" data-stock="12" data-discount="25%"><h3>Smart Watch</h3><p>$200</p><span class="fav">&#9829;</span><p class="details">Heart-rate monitor. 25% off!</p></article>
+  <article class="product card" data-stock="3"><h3>Keyboard</h3><p>$60</p><span class="fav">&#9829;</span><p class="details">Mechanical, RGB backlit.</p></article>
+  <article class="product card" data-stock="0" data-discount="40%"><h3>Webcam</h3><p>$50</p><span class="fav">&#9829;</span><p class="details">1080p HD. 40% off!</p></article>
+</main>
+<!-- jQuery library (from CDN) then our own script -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="q2.js"></script>
+</body>
+</html>

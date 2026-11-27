@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q7 - Search Courses</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:820px;margin:20px auto;padding:0 12px;line-height:1.5}
+button{padding:6px 12px;margin:4px;cursor:pointer}
+input,select{padding:6px;margin:4px}
+.card{border:1px solid #ccc;border-radius:6px;padding:10px;margin:8px 0}
+ul{list-style:none;padding:0}
+.course{padding:8px;border-bottom:1px solid #ddd}
+</style>
+</head>
+<body>
+<header><h1>Search Courses</h1>
+  <input type="search" id="search" placeholder="Type to search..."><button id="clear">Clear</button>
+  <p>Matched: <strong id="count">0</strong></p></header>
+<main><ul id="courses">
+  <li class="course">JavaScript Basics</li><li class="course">Advanced JavaScript</li>
+  <li class="course">Python for Beginners</li><li class="course">HTML and CSS Design</li>
+  <li class="course">jQuery in Practice</li><li class="course">Data Science with Python</li>
+</ul></main>
+<!-- jQuery library (from CDN) then our own script -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="q7.js"></script>
+</body>
+</html>

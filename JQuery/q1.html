@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q1 - Welcome Page Greeting</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:820px;margin:20px auto;padding:0 12px;line-height:1.5}
+button{padding:6px 12px;margin:4px;cursor:pointer}
+input,select{padding:6px;margin:4px}
+.card{border:1px solid #ccc;border-radius:6px;padding:10px;margin:8px 0}
+ul{list-style:none;padding:0}
+#greeting{cursor:pointer;color:#1a5fb4}.quote{color:#c01c28}
+</style>
+</head>
+<body>
+<header><h1 id="greeting">Hello!</h1></header>
+<main>
+  <section class="card">
+    <p id="welcome">Welcome to our website. We are glad you are here!</p>
+    <button id="changeBtn">Change Greeting</button>
+    <button id="toggleBtn">Toggle Welcome Message</button>
+  </section>
+</main>
+<footer><small>Click the greeting to see an alert.</small></footer>
+<!-- jQuery library (from CDN) then our own script -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="q1.js"></script>
+</body>
+</html>
