@@ -1,0 +1,13 @@
+{
+  "users": [
+    {"id":1,"name":"Asha"},{"id":2,"name":"Ben"},{"id":3,"name":"Chitra"},{"id":4,"name":"Dev"},{"id":5,"name":"Esha"}
+  ],
+  "orders": [
+    {"id":1,"userId":1,"total":1500},{"id":2,"userId":2,"total":700},{"id":3,"userId":1,"total":2300},
+    {"id":4,"userId":3,"total":450},{"id":5,"userId":5,"total":990},{"id":6,"userId":4,"total":1200}
+  ],
+  "products": [
+    {"id":1,"name":"Mouse","price":799},{"id":2,"name":"Keyboard","price":2499},{"id":3,"name":"Charger","price":999},
+    {"id":4,"name":"Speaker","price":1799},{"id":5,"name":"Headphones","price":2999}
+  ]
+}

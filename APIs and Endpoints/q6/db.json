@@ -1,0 +1,9 @@
+{
+  "users": [
+    {"id":1,"name":"Asha Rao","email":"asha@gmail.com","password":"asha12345"},
+    {"id":2,"name":"Ben Lee","email":"ben@gmail.com","password":"ben12345"},
+    {"id":3,"name":"Chitra Iyer","email":"chitra@gmail.com","password":"chitra123"},
+    {"id":4,"name":"Dev Patel","email":"dev@gmail.com","password":"dev123456"},
+    {"id":5,"name":"Esha Nair","email":"abc@gmail.com","password":"esha12345"}
+  ]
+}

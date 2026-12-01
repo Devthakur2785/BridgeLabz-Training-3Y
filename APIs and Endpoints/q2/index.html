@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q2 - Employee Status</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:600px;margin:30px auto;padding:0 12px}
+table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #ddd;text-align:left}
+.active{color:green;font-weight:bold}.inactive{color:#c00;font-weight:bold}
+button{padding:5px 12px;cursor:pointer}
+#error{color:#fff;background:#c00;padding:8px;border-radius:4px;display:none;margin:8px 0}
+</style>
+</head>
+<body>
+<header><h1>Employee Status Dashboard</h1></header>
+<main>
+  <div id="error" role="alert"></div>
+  <table><thead><tr><th>Name</th><th>Status</th><th>Toggle</th></tr></thead><tbody id="rows"></tbody></table>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

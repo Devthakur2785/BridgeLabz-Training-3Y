@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q1 - Live Search</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:600px;margin:30px auto;padding:0 12px}
+input{width:100%;padding:10px;font-size:16px;box-sizing:border-box}
+.item{display:flex;align-items:center;gap:12px;border-bottom:1px solid #ddd;padding:8px}
+#loading{display:none;color:#1a73e8;margin:8px 0}
+.spinner{display:inline-block;width:14px;height:14px;border:3px solid #ccc;border-top-color:#1a73e8;border-radius:50%;animation:s .8s linear infinite;vertical-align:middle}
+@keyframes s{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<header><h1>Product Search</h1></header>
+<main>
+  <input type="search" id="search" placeholder="Search products (e.g. wireless)">
+  <p id="loading"><span class="spinner"></span> Loading...</p>
+  <section id="results" aria-live="polite"></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

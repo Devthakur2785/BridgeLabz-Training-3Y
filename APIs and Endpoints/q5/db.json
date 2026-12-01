@@ -1,0 +1,16 @@
+{
+  "timetable": [
+    {"id":1,"day":"Monday","subject":"Mathematics","faculty":"Dr. Sharma","time":"09:00 - 10:00"},
+    {"id":2,"day":"Monday","subject":"Physics","faculty":"Prof. Verma","time":"10:00 - 11:00"},
+    {"id":3,"day":"Monday","subject":"Computer Science","faculty":"Dr. Gupta","time":"11:15 - 12:15"},
+    {"id":4,"day":"Tuesday","subject":"Chemistry","faculty":"Dr. Mehta","time":"09:00 - 10:00"},
+    {"id":5,"day":"Tuesday","subject":"English","faculty":"Ms. Kapoor","time":"10:00 - 11:00"},
+    {"id":6,"day":"Tuesday","subject":"Data Structures","faculty":"Dr. Gupta","time":"11:15 - 12:15"},
+    {"id":7,"day":"Wednesday","subject":"Mathematics","faculty":"Dr. Sharma","time":"09:00 - 10:00"},
+    {"id":8,"day":"Wednesday","subject":"Electronics","faculty":"Prof. Singh","time":"10:00 - 11:00"},
+    {"id":9,"day":"Thursday","subject":"Database Systems","faculty":"Dr. Rao","time":"09:00 - 10:00"},
+    {"id":10,"day":"Thursday","subject":"Physics Lab","faculty":"Prof. Verma","time":"10:00 - 12:00"},
+    {"id":11,"day":"Friday","subject":"Web Technologies","faculty":"Dr. Gupta","time":"09:00 - 10:00"},
+    {"id":12,"day":"Friday","subject":"Seminar","faculty":"Dr. Rao","time":"10:00 - 11:00"}
+  ]
+}

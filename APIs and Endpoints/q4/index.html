@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q4 - Multi-API Dashboard</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:700px;margin:30px auto;padding:0 12px}
+#cards{display:flex;gap:12px;flex-wrap:wrap}
+.card{flex:1;min-width:150px;border:1px solid #ccc;border-radius:8px;padding:16px;text-align:center}
+.card h2{margin:0;font-size:2em}
+.skeleton{background:linear-gradient(90deg,#eee 25%,#ddd 50%,#eee 75%);background-size:200% 100%;animation:sh 1.2s infinite;color:transparent;border-radius:4px}
+@keyframes sh{to{background-position:-200% 0}}
+#warning{display:none;background:#fff3cd;border:1px solid #e0a800;padding:10px;border-radius:6px;margin-bottom:12px}
+</style>
+</head>
+<body>
+<header><h1>Dashboard</h1></header>
+<main>
+  <div id="warning" role="alert">Some data could not be loaded.</div>
+  <section id="cards">
+    <article class="card"><p>Total Users</p><h2 id="users" class="skeleton">000</h2></article>
+    <article class="card"><p>Total Orders</p><h2 id="orders" class="skeleton">000</h2></article>
+    <article class="card"><p>Total Products</p><h2 id="products" class="skeleton">000</h2></article>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "employees": [
+    {"id":1,"name":"Asha Rao","status":"active"},
+    {"id":2,"name":"Ben Lee","status":"inactive"},
+    {"id":3,"name":"Chitra Iyer","status":"active"},
+    {"id":4,"name":"Dev Patel","status":"active"},
+    {"id":5,"name":"Esha Nair","status":"inactive"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "products": [
+    {"id":1,"name":"Wireless Mouse","price":799,"image":"https://placehold.co/60x60?text=Mouse"},
+    {"id":2,"name":"Mechanical Keyboard","price":2499,"image":"https://placehold.co/60x60?text=Keys"},
+    {"id":3,"name":"USB-C Charger","price":999,"image":"https://placehold.co/60x60?text=Charger"},
+    {"id":4,"name":"Bluetooth Speaker","price":1799,"image":"https://placehold.co/60x60?text=Speaker"},
+    {"id":5,"name":"Wireless Headphones","price":2999,"image":"https://placehold.co/60x60?text=Phones"},
+    {"id":6,"name":"Laptop Stand","price":1299,"image":"https://placehold.co/60x60?text=Stand"}
+  ]
+}
